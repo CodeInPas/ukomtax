@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Kompetensi Pajak</title>
+    <style>
+        :root { --primary: #00ADB5; --dark: #222831; --light: #EEEEEE; }
+        body { margin: 0; background: var(--dark); color: white; font-family: 'Segoe UI', sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; overflow: hidden; }
+        .splash-container { text-align: center; animation: fadeIn 1.5s ease-out; }
+        .logo { width: 120px; height: 120px; margin-bottom: 20px; }
+        h1 { font-weight: 300; letter-spacing: 2px; margin: 0; }
+        p { color: var(--primary); font-size: 0.9rem; margin-bottom: 30px; }
+        .btn-start { background: var(--primary); border: none; padding: 15px 40px; color: white; border-radius: 30px; font-weight: bold; cursor: pointer; transition: transform 0.2s; text-decoration: none; display: inline-block; }
+        .btn-start:active { transform: scale(0.9); }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <div class="splash-container">
+        <!-- Contoh SVG Logo -->
+        <svg class="logo" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="#00ADB5" stroke-width="2" />
+            <path d="M30 30 L70 70 M70 30 L30 70" stroke="#00ADB5" stroke-width="8" stroke-linecap="round" />
+        </svg>
+        <h1>Latihan Ujian Kompetensi</h1>
+        <p>Semoga Sukses</p>
+        <a href="quote.html" class="btn-start">MULAI BELAJAR</a>
+    </div>
+</body>
+</html>

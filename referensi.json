@@ -1,0 +1,166 @@
+[
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pendahuluan"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Kewajiban Mendaftarkan Diri dan Melaporkan Usaha"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pembukuan dan Pencatatan"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pembayaran Pajak"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pelaporan Pajak"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pemeriksaan Pajak"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Penetapan dan Ketetapan"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Penagihan Pajak"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Pembetulan"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Sengketa Pajak"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Imbalan Bunga"
+  },
+  {
+    "kategori" : "Ketentuan Umum dan Tata Cara Perpajakan",
+    "topik" : "Ketentuan Khusus"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Karakteristik, Ketentuan Material dan Ketentuan Formal Pajak Penghasilan"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Subjek Pajak Penghasilan"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Objek Pajak Penghasilan"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Biaya atau Pengeluaran yang Boleh Dikurangkan dan yang Tidak Boleh Dikurangkan"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Harga Perolehan dan Pengalihan Harta serta Penilaian Persediaan"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Penyusutan dan Amortisasi Fiskal"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Kompensasi Kerugian, Pemajakan atas Penghasilan Keluarga, dan Penghasilan Tidak Kena Pajak"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Fasilitas Pajak Penghasilan dalam Rangka Mendukung Penanaman Modal dan Fasilitas Pajak Penghasilan atas Kegiatan Tertentu"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Penghitungan Pajak Penghasilan Terutang"
+  },
+  {
+    "kategori" : "Pajak Penghasilan (PPh)",
+    "topik" : "Pelunasan Pajak dalam Tahun Berjalan dan Penghitungan Pajak Akhir Tahun"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Pengantar"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Subjek PPN"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Objek PPN"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Tarif dan DPP"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Saat dan Tempat Terutangnya PPN"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Faktur Pajak, Dokumen Tertentu yang Dipersamakan dengan Faktur Pajak, dan Pengembalian BKP/Pembatalan JKP"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Mekanisme Pengkreditan Pajak Masukan dan Restitusi"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Pajak Penjualan atas Barang Mewah (PPnBM)"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Pemungut PPN"
+  },
+  {
+    "kategori" : "Pajak Pertambahan Nilai (PPN)",
+    "topik" : "Penyetoran dan Pelaporan PPN"
+  },
+  {
+    "kategori" : "Bea Meterai",
+    "topik" : "Objek, Tarif, Saat Terutang, dan Pihak yang Terutang"
+  },
+  {
+    "kategori" : "Bea Meterai",
+    "topik" : "Pembayaran Bea Meterai, Penentuan Keabsahan Meterai, dan Pemeteraian Kemudian"
+  },
+  {
+    "kategori" : "Bea Meterai",
+    "topik" : "Pemungutan Bea Meterai"
+  },
+  {
+    "kategori" : "Bea Meterai",
+    "topik" : "Larangan bagi Pejabat dan Ketentuan Pidana"
+  },
+  {
+    "kategori" : "Pajak Bumi dan Bangunan (PBB)",
+    "topik" : "Subjek Pajak dan Klasifikasi Objek Pajak PBB"
+  },
+  {
+    "kategori" : "Pajak Bumi dan Bangunan (PBB)",
+    "topik" : "Pendaftaran, Pelaporan, dan Pendataan Objek Pajak PBB"
+  },
+  {
+    "kategori" : "Pajak Bumi dan Bangunan (PBB)",
+    "topik" : "Penilaian dan Pengenaan PBB"
+  },
+  {
+    "kategori" : "Pajak Bumi dan Bangunan (PBB)",
+    "topik" : "SPPT, SKP PBB, dan STP PBB"
+  },
+  {
+    "kategori" : "Pajak Bumi dan Bangunan (PBB)",
+    "topik" : "Upaya Hukum PBB"
+  }
+]
